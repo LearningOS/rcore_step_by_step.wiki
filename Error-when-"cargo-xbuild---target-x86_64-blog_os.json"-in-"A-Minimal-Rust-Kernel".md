@@ -1,8 +1,9 @@
+执行
 ```
 cargo xbuild --target x86_64-blog_os.json
 ```
 
-在执行以上代码时，出现错误
+出现错误
 ```
 error: failed to resolve patches for `https://github.com/rust-lang/crates.io-index`
 
