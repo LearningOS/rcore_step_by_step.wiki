@@ -44,6 +44,12 @@ step：
 
 8. 创建页表
 
+练习：
+
+* 简单：实现页表的基本操作（`map`, `unmap`, `translate_page`）
+* 中等：实现延迟映射物理内存
+* 困难：实现 页面置换 或 写时复制 机制
+
 ### Lab4：内核线程
 
 step：
@@ -51,6 +57,12 @@ step：
 9. 内核线程
 
 10. 线程调度
+
+练习：
+
+* 简单：重写上下文切换函数
+* 中等：重新实现一遍线程管理器
+* 困难：实现一个基于 [Future](https://doc.rust-lang.org/core/future/trait.Future.html) 的执行调度框架
 
 ### Lab5：用户进程
 
