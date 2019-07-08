@@ -37,6 +37,9 @@ step：
 
 7. 内存分配
 
+练习：
+
+* 困难：修改 Cargo.toml 中的 buddy-allocator = { git = "https://github.com/xy-plus/buddy-allocator" } ，参考示例代码，自己实现一个内存分配算法，用自己仓库的链接替换掉上述链接，同时为自己的代码实现正确性检察函数。
 
 ### Lab3：虚拟内存管理
 
