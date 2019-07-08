@@ -46,7 +46,10 @@ step：
 
 练习：
 
-* 困难：修改 Cargo.toml 中的 `buddy-allocator = { git = "https://github.com/xy-plus/buddy-allocator" }` ，参考示例代码，自己实现一个内存分配算法，用自己仓库的链接替换掉上述链接，同时为自己的代码实现正确性检察函数。
+* 简单：阅读 Cargo.toml 中的 `buddy-allocator = { git = "https://github.com/xy-plus/buddy-allocator" }` 代码，理解物理内存分配，了解内存分配算法。
+
+* 中等：修改 Cargo.toml 中的 `buddy-allocator = { git = "https://github.com/xy-plus/buddy-allocator" }` ，参考示例代码，自己实现一个内存分配算法，用自己仓库的链接替换掉上述链接，同时为自己的代码实现正确性检察函数。
+
 * 困难：当堆空间不足的时候，进行堆空间的扩张。
 
 ### Lab3：虚拟内存管理
