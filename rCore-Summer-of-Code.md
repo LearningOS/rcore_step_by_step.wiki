@@ -46,7 +46,7 @@ step：
 
 练习：
 
-* 困难：修改 Cargo.toml 中的 buddy-allocator = { git = "https://github.com/xy-plus/buddy-allocator" } ，参考示例代码，自己实现一个内存分配算法，用自己仓库的链接替换掉上述链接，同时为自己的代码实现正确性检察函数。
+* 困难：修改 Cargo.toml 中的 `buddy-allocator = { git = "https://github.com/xy-plus/buddy-allocator" }` ，参考示例代码，自己实现一个内存分配算法，用自己仓库的链接替换掉上述链接，同时为自己的代码实现正确性检察函数。
 
 ### Lab3：虚拟内存管理
 
@@ -56,6 +56,7 @@ step：
 
 练习：
 
+* 超简单：阅读 riscv-privileged-v1.10: 4.3.2 Virtual Address Translation Process
 * 简单：实现页表的基本操作（`map`, `unmap`, `translate_page`）
 * 中等：实现延迟映射物理内存
 * 困难：实现 页面置换 或 写时复制 机制
