@@ -135,3 +135,4 @@ step：
 
 ## rCore挑战项目
 - [rCore挑战项目](https://github.com/rcore-os/rCore/wiki/Challenges)
+如完成其中一个，可免试到清华大学计算机系操作系统课题组实习
