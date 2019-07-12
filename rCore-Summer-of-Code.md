@@ -132,3 +132,6 @@ step：
 * 简单：实现只读文件SFS系统
 * 中等：实现可读可写的SFS文件系统
 * 困难：实现创建、删除文件的系统调用，能够在用户程序中创建删除文件
+
+## rCore挑战项目
+- [rCore挑战项目](https://github.com/rcore-os/rCore/wiki/Challenges)
