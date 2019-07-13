@@ -12,7 +12,7 @@
 |Zhenyanjie|甄艳洁|戴臻旸|
 |Yourens|沈游人|王润基|
 |MashPlant|李晨昊|刘丰源|
-||黄淳祯|贾越凯|
+|huangchunzhen|黄淳祯|贾越凯|
 
 ## 课程安排
 - https://github.com/rcore-os/rCore/wiki/tutorial
