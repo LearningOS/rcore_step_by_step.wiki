@@ -1,18 +1,21 @@
 ## Students & TAs
-
+### 还在坚持
 | Github | Name | TA |
 |--------|------|----|
 |BalladeChan|陈英杰|陈嘉杰|
 |chao_wu8@163.com|吴超|刘丰源|
 |806998861@qq.com|贺鹏飞|潘庆霖|
 |coolbacon|许雪松|潘庆霖|
-|dragonfly-zh|赵龙飞|戴臻旸|
 |835277397@qq.com|唐智健|王润基|
-|hongji.chen@qq.com|陈鸿基|陈嘉杰|
 |Zhenyanjie|甄艳洁|戴臻旸|
 |Yourens|沈游人|王润基|
 |MashPlant|李晨昊|刘丰源|
 |huangchunzhen|黄淳祯|贾越凯|
+### 第一周离开
+| Github | Name | TA |
+|--------|------|----|
+|dragonfly-zh|赵龙飞|戴臻旸|
+|hongji.chen@qq.com|陈鸿基|陈嘉杰|
 
 ## 课程安排
 - https://github.com/rcore-os/rCore/wiki/tutorial
