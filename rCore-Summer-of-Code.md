@@ -11,6 +11,8 @@
 |Yourens|沈游人|王润基|
 |MashPlant|李晨昊|刘丰源|
 |huangchunzhen|黄淳祯|贾越凯|
+|DeathWish5|张译仁|王润基|
+
 ### 第一周离开
 | Github | Name | TA |
 |--------|------|----|
